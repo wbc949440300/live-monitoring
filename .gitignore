@@ -1,0 +1,34 @@
+# 依赖
+web/node_modules/
+server-node/node_modules/
+
+# 构建产物（由 npm run build 生成）
+web/dist/
+server-node/dist/
+
+# 打包构建产物与二进制（体积大，不进入源码仓库；仅保留脚本模板与配置）
+server-node/pack/*
+!server-node/pack/scripts/
+!server-node/pack/scripts/**
+!server-node/pack/sea-config.json
+
+# 运行时数据与本地配置
+server/rooms.json
+server/.instance.lock/
+server-node/server/rooms.json
+recordings/
+__pycache__/
+
+# 已打包的发布版本（大文件，单独备份，不进入源码仓库）
+release/*
+!release/版本历史.txt
+
+# 日志与临时文件
+*.log
+*.tmp
+.zcode/
+
+# 系统临时文件
+.DS_Store
+Thumbs.db
+desktop.ini

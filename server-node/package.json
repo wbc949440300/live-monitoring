@@ -1,0 +1,19 @@
+{
+  "name": "live-monitor-server-node",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "直播间爬取与录制桥接服务（TS/Node 版，零运行时依赖）",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/main.js",
+    "test": "npm run build && node --test test/timeline.test.mjs test/recorder.test.mjs test/recorder-keys.test.mjs test/disk-guard.test.mjs test/poll-interval.test.mjs test/retention.test.mjs test/recording-time.test.mjs test/hls.test.mjs test/ffmpeg.test.mjs test/probe-abort.test.mjs test/server.integration.test.mjs test/multi-platform.integration.test.mjs test/auth.integration.test.mjs test/settings.integration.test.mjs test/instance-lock.test.mjs test/https.integration.test.mjs test/delete.integration.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.11"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.6.0"
+  }
+}

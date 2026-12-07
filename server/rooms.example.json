@@ -1,0 +1,27 @@
+{
+  "_comment": "复制为 rooms.json 后生效。recordings_root 为 null 时默认使用项目内 recordings/；如需沿用旧核心目录，请显式设置 LIVE_MONITOR_CORE 或 RECORDINGS_ROOT。poll_interval_s=发现开播的轮询周期（单房间建议 12；房间数 >=6/10/15/20 时会自动放宽到 20/30/45/60，无需手动改）；segment_seconds=录制分段时长；record_default=房间默认是否录制（单房间可用 \"record\": false 关闭）；merge_minutes=整时合并粒度，默认 15 分钟一个完整视频（复盘定位用；不建议设成 1，合并频率会追不上录制）；retention_days=保留天数（0=不清理）；min_free_gb=磁盘最低剩余空间 GB（0=不限制，仅靠磁盘写满硬保护）。房间数上限 20 个。",
+  "recordings_root": null,
+  "rooms": [
+    {
+      "platform": "douyin",
+      "rid": "106288756897",
+      "alias": "家居日用旗舰店"
+    },
+    {
+      "platform": "douyin",
+      "rid": "51234567",
+      "alias": "食品生鲜旗舰店"
+    },
+    {
+      "platform": "douyin",
+      "rid": "63452019",
+      "alias": "服饰工厂店"
+    }
+  ],
+  "poll_interval_s": 12,
+  "segment_seconds": 10,
+  "record_default": true,
+  "merge_minutes": 15,
+  "retention_days": 0,
+  "min_free_gb": 0
+}

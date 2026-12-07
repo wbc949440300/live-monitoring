@@ -1,0 +1,9 @@
+# 统一文本换行处理
+* text=auto
+
+# Linux 脚本必须保持 LF（本项目曾因 CRLF 三次返工）
+*.sh text eol=lf
+
+# Windows 脚本保持 CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf

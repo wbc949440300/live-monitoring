@@ -1,0 +1,36 @@
+# 直播间爬取与录制 - 异常通知配置（可选）
+#
+# 用法：把本文件复制为 notify.conf，填入你想用的通道，然后保存即可。
+#       全部留空 = 不发送通知，只写 logs/health-state.txt。
+#
+# 支持多个通道同时填，会各发一份。填哪个用哪个，没填的忽略。
+# 修改后无需重启服务，下次 healthcheck 运行时生效。
+
+# ---- 企业微信群机器人（群设置 → 群机器人 → 添加机器人） ----
+# 形如 https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=xxxxxxxx
+WECOM_WEBHOOK=
+
+# ---- 钉钉群机器人（群设置 → 智能群助手 → 添加机器人 → 自定义） ----
+# 形如 https://oapi.dingtalk.com/robot/send?access_token=xxxxxxxx
+# 注意：安全设置请选「自定义关键词」，关键词填「直播」即可（本脚本消息含“直播录制”）
+DINGTALK_WEBHOOK=
+
+# ---- 飞书群机器人（群设置 → 群机器人 → 添加 → 自定义机器人） ----
+# 形如 https://open.feishu.cn/open-apis/bot/v2/hook/xxxxxxxx
+FEISHU_WEBHOOK=
+
+# ---- Server酱（微信推送，最简单） ----
+# 打开 https://sct.ftqq.com 微信扫码登录，复制 SendKey 填在这里
+SERVERCHAN_KEY=
+
+# ---- PushPlus（微信推送，备选） ----
+# 打开 https://www.pushplus.plus 微信扫码登录，复制 token 填在这里
+PUSHPLUS_TOKEN=
+
+# ---- 通用 Webhook ----
+# 任何能接收 POST JSON {"text": "..."} 的地址
+GENERIC_WEBHOOK=
+
+# ---- 重复提醒间隔（分钟） ----
+# 持续异常时每隔多少分钟再提醒一次；状态变化时会立即通知，恢复时也会通知。
+NOTIFY_MIN_INTERVAL_MIN=60

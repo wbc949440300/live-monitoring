@@ -1,0 +1,31 @@
+/* 全局主题：紫色主色，贴近参考界面 */
+:root {
+  --brand: #7b5cf5;
+  --brand-light: #f3efff;
+  --el-color-primary: #7b5cf5;
+  --el-color-primary-light-3: #9980f8;
+  --el-color-primary-light-5: #b7a6fa;
+  --el-color-primary-light-7: #d6ccfd;
+  --el-color-primary-light-8: #e4ddfe;
+  --el-color-primary-light-9: #f3efff;
+  --el-color-primary-dark-2: #6249d4;
+}
+
+* { box-sizing: border-box; }
+
+html, body, #app {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif;
+  background: #f5f6fa;
+  color: #303133;
+  font-size: 14px;
+}
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: #d4d7e3; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #b8bdd1; }
+::-webkit-scrollbar-track { background: transparent; }
